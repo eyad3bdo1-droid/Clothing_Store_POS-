@@ -1,0 +1,10 @@
+{
+  "name": "clothing-store-pos",
+  "version": "1.0.0",
+  "description": "Clothing Store POS",
+  "main": "main.js",
+  "author": "Store",
+  "scripts": { "start": "electron .", "dist": "electron-builder --win portable --publish never" },
+  "devDependencies": { "electron": "^33.0.0", "electron-builder": "^25.1.8" },
+  "build": { "appId": "com.store.pos", "productName": "ClothingStorePOS", "files": ["index.html", "main.js", "package.json"], "win": { "target": "portable" } }
+}
